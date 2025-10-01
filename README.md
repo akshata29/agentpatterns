@@ -85,6 +85,32 @@ python agent_framework_patterns/handoff/step4_handoff.py
 python agent_framework_patterns/magentic/step5_magentic.py
 ```
 
+## Web Dashboard UI
+
+The project includes a modern Streamlit-based web dashboard that provides a professional interface for running all orchestration patterns with real-time monitoring and agent tracking.
+
+### Homepage
+The main interface allows you to select orchestration patterns, configure business scenarios, and customize task inputs:
+
+![Homepage](docs/images/homepage.jpg)
+
+### Pattern In Progress
+Real-time monitoring shows live agent execution with progress tracking, individual agent status, and sequential completion indicators:
+
+![Pattern In Progress](docs/images/Pattern_InProgress.jpg)
+
+### Completed Execution  
+Comprehensive results view displaying execution metrics, individual agent inputs/outputs, and detailed performance analytics:
+
+![Completed Execution](docs/images/Completed_Execution.jpg)
+
+### Running the Dashboard
+```bash
+# Start the web dashboard
+cd web_ui
+streamlit run dashboard_core.py
+```
+
 ## Pattern Explanations
 
 ### Sequential Orchestration
